@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Focus Tracker Tab Monitor",
+  "version": "1.0",
+  "description": "Reports active tab URL and title to focus tracker server",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Focus Tracker Active"
+  },
+  "host_permissions": [
+    "http://localhost:7789/*"
+  ]
+}
